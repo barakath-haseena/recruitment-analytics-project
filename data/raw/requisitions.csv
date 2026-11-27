@@ -1,0 +1,161 @@
+requisition_id,job_role,department,hiring_manager,req_approved_date,position_type,status
+REQ1000,Data Analyst,Analytics,Mgr_F,2025-04-16,Net New Growth,Filled
+REQ1001,HR Executive,HR,Mgr_D,2025-02-05,Net New Growth,Cancelled
+REQ1002,Account Manager,Sales,Mgr_C,2025-07-22,Replacement,Filled
+REQ1003,QA Engineer,Engineering,Mgr_C,2025-10-30,Replacement,Filled
+REQ1004,QA Engineer,Engineering,Mgr_C,2025-11-18,Replacement,Cancelled
+REQ1005,Finance Analyst,Finance,Mgr_E,2025-03-17,Net New Growth,Cancelled
+REQ1006,Data Analyst,Analytics,Mgr_B,2025-03-20,Replacement,Filled
+REQ1007,HR Executive,HR,Mgr_B,2025-01-13,Replacement,Filled
+REQ1008,Business Analyst,Analytics,Mgr_C,2025-02-16,Replacement,Filled
+REQ1009,Data Analyst,Analytics,Mgr_A,2025-07-03,Replacement,Cancelled
+REQ1010,Sales Executive,Sales,Mgr_A,2025-06-30,Replacement,Filled
+REQ1011,Support Associate,Operations,Mgr_A,2025-05-03,Net New Growth,Filled
+REQ1012,HR Executive,HR,Mgr_E,2025-04-13,Replacement,Filled
+REQ1013,HR Executive,HR,Mgr_E,2025-10-01,Replacement,Cancelled
+REQ1014,HR Executive,HR,Mgr_E,2025-06-01,Replacement,Filled
+REQ1015,Finance Analyst,Finance,Mgr_C,2025-09-24,Net New Growth,Filled
+REQ1016,Sales Executive,Sales,Mgr_E,2025-11-14,Net New Growth,Filled
+REQ1017,Business Analyst,Analytics,Mgr_A,2025-04-15,Replacement,Filled
+REQ1018,Finance Analyst,Finance,Mgr_F,2025-03-08,Replacement,Filled
+REQ1019,Sales Executive,Sales,Mgr_D,2025-11-11,Replacement,Cancelled
+REQ1020,Sales Executive,Sales,Mgr_F,2025-07-29,Replacement,Filled
+REQ1021,QA Engineer,Engineering,Mgr_A,2025-04-07,Net New Growth,Filled
+REQ1022,Business Analyst,Analytics,Mgr_C,2025-07-25,Replacement,Filled
+REQ1023,Support Associate,Operations,Mgr_E,2025-06-19,Replacement,Filled
+REQ1024,Finance Analyst,Finance,Mgr_C,2025-10-26,Net New Growth,Filled
+REQ1025,Account Manager,Sales,Mgr_C,2025-03-26,Replacement,Filled
+REQ1026,QA Engineer,Engineering,Mgr_A,2025-11-24,Replacement,Filled
+REQ1027,Finance Analyst,Finance,Mgr_C,2025-11-05,Replacement,Cancelled
+REQ1028,Sales Executive,Sales,Mgr_B,2025-03-01,Replacement,Filled
+REQ1029,QA Engineer,Engineering,Mgr_B,2025-02-24,Replacement,Filled
+REQ1030,Sales Executive,Sales,Mgr_E,2025-06-25,Replacement,Cancelled
+REQ1031,Software Engineer,Engineering,Mgr_D,2025-01-15,Replacement,Filled
+REQ1032,Data Analyst,Analytics,Mgr_D,2025-04-09,Replacement,Filled
+REQ1033,Sales Executive,Sales,Mgr_C,2025-05-24,Replacement,Filled
+REQ1034,Finance Analyst,Finance,Mgr_F,2025-11-16,Net New Growth,Filled
+REQ1035,Data Analyst,Analytics,Mgr_A,2025-11-24,Replacement,Filled
+REQ1036,Finance Analyst,Finance,Mgr_C,2025-02-20,Replacement,Filled
+REQ1037,Finance Analyst,Finance,Mgr_A,2025-10-22,Replacement,Filled
+REQ1038,Software Engineer,Engineering,Mgr_C,2025-01-31,Net New Growth,Filled
+REQ1039,Account Manager,Sales,Mgr_F,2025-09-05,Net New Growth,Filled
+REQ1040,Business Analyst,Analytics,Mgr_C,2025-10-07,Replacement,Cancelled
+REQ1041,HR Executive,HR,Mgr_F,2025-10-21,Replacement,Filled
+REQ1042,HR Executive,HR,Mgr_C,2025-03-15,Replacement,Filled
+REQ1043,QA Engineer,Engineering,Mgr_E,2025-10-22,Replacement,Filled
+REQ1044,Data Analyst,Analytics,Mgr_C,2025-02-08,Replacement,Filled
+REQ1045,Support Associate,Operations,Mgr_B,2025-06-21,Replacement,Filled
+REQ1046,Sales Executive,Sales,Mgr_E,2025-06-04,Replacement,Cancelled
+REQ1047,Support Associate,Operations,Mgr_F,2025-04-15,Replacement,Filled
+REQ1048,HR Executive,HR,Mgr_B,2025-01-08,Replacement,Filled
+REQ1049,Finance Analyst,Finance,Mgr_E,2025-09-12,Replacement,Filled
+REQ1050,HR Executive,HR,Mgr_B,2025-04-21,Net New Growth,Filled
+REQ1051,Business Analyst,Analytics,Mgr_E,2025-08-07,Replacement,Cancelled
+REQ1052,QA Engineer,Engineering,Mgr_E,2025-05-16,Net New Growth,Filled
+REQ1053,Sales Executive,Sales,Mgr_C,2025-05-04,Replacement,Filled
+REQ1054,Sales Executive,Sales,Mgr_E,2025-10-20,Net New Growth,Filled
+REQ1055,Data Analyst,Analytics,Mgr_B,2025-02-01,Net New Growth,Filled
+REQ1056,Sales Executive,Sales,Mgr_A,2025-09-01,Net New Growth,Cancelled
+REQ1057,Business Analyst,Analytics,Mgr_A,2025-09-04,Net New Growth,Filled
+REQ1058,HR Executive,HR,Mgr_C,2025-05-06,Net New Growth,Filled
+REQ1059,HR Executive,HR,Mgr_F,2025-03-28,Replacement,Filled
+REQ1060,Support Associate,Operations,Mgr_A,2025-01-02,Net New Growth,Filled
+REQ1061,HR Executive,HR,Mgr_C,2025-11-06,Replacement,Filled
+REQ1062,QA Engineer,Engineering,Mgr_E,2025-11-09,Replacement,Cancelled
+REQ1063,Support Associate,Operations,Mgr_B,2025-03-21,Replacement,Filled
+REQ1064,QA Engineer,Engineering,Mgr_E,2025-01-11,Net New Growth,Filled
+REQ1065,Software Engineer,Engineering,Mgr_B,2025-02-10,Replacement,Filled
+REQ1066,Support Associate,Operations,Mgr_E,2025-01-23,Replacement,Filled
+REQ1067,QA Engineer,Engineering,Mgr_D,2025-10-02,Replacement,Cancelled
+REQ1068,Data Analyst,Analytics,Mgr_D,2025-10-22,Replacement,Filled
+REQ1069,Sales Executive,Sales,Mgr_B,2025-02-20,Replacement,Filled
+REQ1070,Finance Analyst,Finance,Mgr_C,2025-09-04,Replacement,Filled
+REQ1071,Business Analyst,Analytics,Mgr_F,2025-03-01,Replacement,Filled
+REQ1072,Sales Executive,Sales,Mgr_A,2025-05-02,Replacement,Filled
+REQ1073,Business Analyst,Analytics,Mgr_E,2025-07-17,Replacement,Filled
+REQ1074,HR Executive,HR,Mgr_C,2025-08-26,Replacement,Filled
+REQ1075,Sales Executive,Sales,Mgr_E,2025-10-16,Replacement,Filled
+REQ1076,Software Engineer,Engineering,Mgr_D,2025-01-15,Replacement,Filled
+REQ1077,Software Engineer,Engineering,Mgr_C,2025-03-06,Net New Growth,Filled
+REQ1078,Account Manager,Sales,Mgr_B,2025-04-03,Replacement,Filled
+REQ1079,HR Executive,HR,Mgr_D,2025-04-13,Net New Growth,Filled
+REQ1080,Support Associate,Operations,Mgr_A,2025-11-26,Net New Growth,Filled
+REQ1081,QA Engineer,Engineering,Mgr_D,2025-09-14,Replacement,Filled
+REQ1082,Business Analyst,Analytics,Mgr_A,2025-04-16,Replacement,Filled
+REQ1083,Finance Analyst,Finance,Mgr_D,2025-11-17,Replacement,Filled
+REQ1084,Account Manager,Sales,Mgr_D,2025-06-14,Net New Growth,Filled
+REQ1085,HR Executive,HR,Mgr_A,2025-06-15,Replacement,Filled
+REQ1086,Data Analyst,Analytics,Mgr_E,2025-05-24,Net New Growth,Filled
+REQ1087,Software Engineer,Engineering,Mgr_C,2025-02-17,Replacement,Filled
+REQ1088,HR Executive,HR,Mgr_E,2025-11-05,Replacement,Filled
+REQ1089,Finance Analyst,Finance,Mgr_A,2025-01-05,Replacement,Filled
+REQ1090,QA Engineer,Engineering,Mgr_B,2025-02-27,Net New Growth,Filled
+REQ1091,Finance Analyst,Finance,Mgr_C,2025-03-17,Replacement,Filled
+REQ1092,Finance Analyst,Finance,Mgr_B,2025-04-03,Net New Growth,Filled
+REQ1093,QA Engineer,Engineering,Mgr_B,2025-02-13,Net New Growth,Filled
+REQ1094,Support Associate,Operations,Mgr_D,2025-01-06,Replacement,Filled
+REQ1095,Software Engineer,Engineering,Mgr_A,2025-08-12,Replacement,Filled
+REQ1096,Software Engineer,Engineering,Mgr_E,2025-11-16,Replacement,Filled
+REQ1097,HR Executive,HR,Mgr_A,2025-02-10,Net New Growth,Filled
+REQ1098,Account Manager,Sales,Mgr_B,2025-04-08,Replacement,Filled
+REQ1099,Business Analyst,Analytics,Mgr_D,2025-06-17,Net New Growth,Filled
+REQ1100,Finance Analyst,Finance,Mgr_E,2025-11-03,Replacement,Filled
+REQ1101,Business Analyst,Analytics,Mgr_B,2025-08-18,Net New Growth,Cancelled
+REQ1102,Finance Analyst,Finance,Mgr_B,2025-09-10,Net New Growth,Cancelled
+REQ1103,Data Analyst,Analytics,Mgr_F,2025-07-11,Replacement,Filled
+REQ1104,Finance Analyst,Finance,Mgr_F,2025-05-18,Net New Growth,Filled
+REQ1105,Finance Analyst,Finance,Mgr_D,2025-03-07,Net New Growth,Filled
+REQ1106,Finance Analyst,Finance,Mgr_C,2025-10-13,Net New Growth,Filled
+REQ1107,Account Manager,Sales,Mgr_C,2025-09-23,Replacement,Filled
+REQ1108,Sales Executive,Sales,Mgr_D,2025-01-09,Replacement,Filled
+REQ1109,HR Executive,HR,Mgr_D,2025-08-25,Replacement,Filled
+REQ1110,Software Engineer,Engineering,Mgr_B,2025-01-28,Replacement,Filled
+REQ1111,Finance Analyst,Finance,Mgr_A,2025-09-01,Replacement,Cancelled
+REQ1112,Account Manager,Sales,Mgr_A,2025-09-30,Replacement,Filled
+REQ1113,Sales Executive,Sales,Mgr_F,2025-02-13,Replacement,Filled
+REQ1114,Sales Executive,Sales,Mgr_C,2025-05-24,Replacement,Filled
+REQ1115,Account Manager,Sales,Mgr_C,2025-02-10,Replacement,Filled
+REQ1116,Data Analyst,Analytics,Mgr_C,2025-07-07,Net New Growth,Filled
+REQ1117,Business Analyst,Analytics,Mgr_E,2025-11-03,Net New Growth,Filled
+REQ1118,Software Engineer,Engineering,Mgr_A,2025-01-27,Replacement,Filled
+REQ1119,Business Analyst,Analytics,Mgr_A,2025-05-12,Replacement,Filled
+REQ1120,QA Engineer,Engineering,Mgr_B,2025-11-18,Net New Growth,Cancelled
+REQ1121,HR Executive,HR,Mgr_C,2025-04-10,Replacement,Filled
+REQ1122,Account Manager,Sales,Mgr_E,2025-02-13,Replacement,Filled
+REQ1123,Sales Executive,Sales,Mgr_C,2025-06-11,Replacement,Filled
+REQ1124,Finance Analyst,Finance,Mgr_C,2025-06-17,Replacement,Filled
+REQ1125,Account Manager,Sales,Mgr_F,2025-08-07,Replacement,Filled
+REQ1126,Data Analyst,Analytics,Mgr_A,2025-04-14,Net New Growth,Cancelled
+REQ1127,HR Executive,HR,Mgr_D,2025-11-12,Replacement,Cancelled
+REQ1128,Account Manager,Sales,Mgr_D,2025-06-21,Replacement,Filled
+REQ1129,Account Manager,Sales,Mgr_C,2025-04-05,Net New Growth,Filled
+REQ1130,Account Manager,Sales,Mgr_E,2025-11-13,Net New Growth,Filled
+REQ1131,Sales Executive,Sales,Mgr_B,2025-11-02,Replacement,Filled
+REQ1132,Data Analyst,Analytics,Mgr_F,2025-06-14,Replacement,Filled
+REQ1133,Account Manager,Sales,Mgr_B,2025-01-09,Replacement,Filled
+REQ1134,Finance Analyst,Finance,Mgr_D,2025-07-16,Replacement,Filled
+REQ1135,Software Engineer,Engineering,Mgr_D,2025-07-03,Replacement,Filled
+REQ1136,Account Manager,Sales,Mgr_F,2025-02-18,Net New Growth,Filled
+REQ1137,Data Analyst,Analytics,Mgr_C,2025-07-29,Replacement,Filled
+REQ1138,QA Engineer,Engineering,Mgr_B,2025-10-05,Replacement,Filled
+REQ1139,QA Engineer,Engineering,Mgr_A,2025-02-04,Net New Growth,Filled
+REQ1140,Support Associate,Operations,Mgr_C,2025-08-27,Replacement,Cancelled
+REQ1141,Business Analyst,Analytics,Mgr_E,2025-02-16,Net New Growth,Filled
+REQ1142,Software Engineer,Engineering,Mgr_A,2025-09-05,Net New Growth,Filled
+REQ1143,QA Engineer,Engineering,Mgr_F,2025-05-19,Replacement,Cancelled
+REQ1144,Support Associate,Operations,Mgr_D,2025-01-03,Replacement,Filled
+REQ1145,Finance Analyst,Finance,Mgr_A,2025-11-15,Net New Growth,Filled
+REQ1146,Data Analyst,Analytics,Mgr_B,2025-02-24,Net New Growth,Filled
+REQ1147,Software Engineer,Engineering,Mgr_D,2025-07-16,Net New Growth,Filled
+REQ1148,Finance Analyst,Finance,Mgr_B,2025-03-01,Replacement,Filled
+REQ1149,Data Analyst,Analytics,Mgr_A,2025-11-04,Net New Growth,Filled
+REQ1150,Finance Analyst,Finance,Mgr_D,2025-09-01,Replacement,Filled
+REQ1151,Software Engineer,Engineering,Mgr_E,2025-09-23,Replacement,Filled
+REQ1152,Support Associate,Operations,Mgr_A,2025-05-23,Replacement,Filled
+REQ1153,Software Engineer,Engineering,Mgr_B,2025-06-04,Net New Growth,Cancelled
+REQ1154,QA Engineer,Engineering,Mgr_B,2025-07-29,Replacement,Filled
+REQ1155,Account Manager,Sales,Mgr_D,2025-09-16,Replacement,Filled
+REQ1156,Business Analyst,Analytics,Mgr_E,2025-10-07,Net New Growth,Filled
+REQ1157,Account Manager,Sales,Mgr_E,2025-01-06,Replacement,Filled
+REQ1158,Sales Executive,Sales,Mgr_F,2025-08-07,Replacement,Filled
+REQ1159,Finance Analyst,Finance,Mgr_E,2025-02-06,Replacement,Filled
