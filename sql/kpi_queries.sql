@@ -137,12 +137,17 @@ WHERE c.final_status = 'Hired'
 
 
 -- candidate-withdrawal-reasons-rate
-SELECT withdrawal_reason, COUNT(*) AS candidates, 
-    ROUND(100.0 * COUNT(*) / SUM(COUNT(*))OVER(), 1) AS pct
+SELECT
+    withdrawal_reason,
+    COUNT(*) AS candidates,
+    ROUND(
+        100.0 * COUNT(*) /
+        SUM(COUNT(*)) OVER (), 1
+    ) AS pct
 FROM candidates
 WHERE LOWER(TRIM(final_status)) = 'withdrawn'
 GROUP BY withdrawal_reason
-ORDER BY candidates DESC
+ORDER BY candidates DESC;
 
 
 
