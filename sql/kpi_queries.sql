@@ -5,7 +5,7 @@ SUM(CASE WHEN final_status = 'Hired' THEN 1 ELSE 0 END) AS hires,
 ROUND(100.0* SUM (CASE WHEN final_status = 'Hired' THEN 1 ELSE 0 END)/ COUNT(*), 2 ) AS hire_rate_perc
 FROM candidates
 GROUP BY source
-ORDER BY hire_rate_perc DESC
+ORDER BY hire_rate_perc DESC;
 
 -- time-to-hire
 SELECT COUNT(*) AS hires,
@@ -25,16 +25,16 @@ SELECT source,
 COUNT(*) AS hires,
 ROUND(
     AVG(
-        julianday(joining_date) -
+        julianday(offer_accepted_date) -
         julianday(application_date)
 ), 2
     ) AS avg_time_to_hire_by_source
 FROM candidates
 WHERE final_status = 'Hired'
 AND application_date IS NOT NULL
-AND joining_date IS NOT NULL
+AND offer_accepted_date IS NOT NULL
 GROUP BY source
-ORDER BY avg_time_to_hire_by_source ASC
+ORDER BY avg_time_to_hire_by_source ASC;
 
 
 -- full-funnel-throughput
@@ -106,7 +106,7 @@ FROM funnel_with_previous
 ORDER BY stage_order;
 
 
--- requistion-cancellation-rate
+-- requisItion-cancellation-rate
 SELECT
 COUNT(*) AS total_reqs,
 SUM(
@@ -133,7 +133,7 @@ SELECT COUNT(*) AS filled,
 ROUND(AVG(julianday(c.offer_accepted_date)-julianday(r.req_approved_date)), 2) AS avg_time_to_fill_days
 FROM candidates c
 JOIN requisitions r ON c.requisition_id = r.requisition_id
-WHERE c.final_status = 'Hired'
+WHERE c.final_status = 'Hired';
 
 
 -- candidate-withdrawal-reasons-rate
