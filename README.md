@@ -1,7 +1,6 @@
 # Recruitment Funnel Analytics
 
-![Dashboard](screenshots/Recruitment Analysis 1.png)
-
+![Dashboard](screenshots/Recruitment%20Analysis%201.png)
 > **All data in this project is simulated.** It was generated with `data/raw/generate_recruitment_data.py` for practice. Patterns in the results come from how the data was generated, not from real hiring.
 
 ## Project summary
@@ -71,13 +70,14 @@ Time-to-hire ends at **offer acceptance**, not the joining date, because the gap
 - Cancelled requisitions are included in candidate counts but cannot produce hires.
 
 ## Dashboard with a filter applied
-![Dashboard with Referral filter applied](screenshots/Recruitment Analysis 2 (Slicer Selection).png)
+![Dashboard with Referral filter applied](screenshots/Recruitment%20Analysis%202%20%28Slicer%20Selection%29.png)
 
 Filters for source and job role update every card and chart. The view above shows the Referral source selected.
 
 ## Repository structure
 - `powerbi/recruitment_dashboard.pbix`: Power BI dashboard (open in Power BI Desktop)
-- `powerbi/dashboard_full.png` and `powerbi/dashboard_referral_filter.png`: dashboard screenshots
+- `screenshots/Recruitment Analysis 1.png`: Full Power BI dashboard.
+- `screenshots/Recruitment Analysis 2 (Slicer Selection).png`: Dashboard with Referral filter applied.
 - `sql/kpi_queries.sql`: all KPI queries
 - `data/raw/candidates.csv` and `data/raw/requisitions.csv`: original simulated data
 - `data/raw/generate_recruitment_data.py`: script that generated the data
